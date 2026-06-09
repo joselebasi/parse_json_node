@@ -1,7 +1,7 @@
 const fs = require("fs");
 
 const INPUT_FILE = "info.ndjson";
-const OUTPUT_FILE = "output.csv";
+const OUTPUT_FILE = "output_total_ide.csv";
 
 function escapeCsv(value) {
   if (value === null || value === undefined) return "";
